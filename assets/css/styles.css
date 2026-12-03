@@ -8,11 +8,23 @@
   --ok-bg: #F7FFC2; --ok-line: #D6E86A;
   --gap: 16px; --card-gap: var(--gap);
   --pad-page: clamp(16px, 4vw, 38px); --maxw: 1120px;
+  --pad-section: clamp(32px, 6vw, 64px);
   --radius-shell: 18px; --radius-card: 14px; --radius-field: 10px; --radius-btn: 8px;
   --font: 'Inter Tight', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   color-scheme: light;
 }
+/* Espaciado entre secciones y bloques */
+section { padding: var(--pad-section) 0; }
+.page > section + section { padding-top: 0; }
+.page > .hero + section { padding-top: var(--pad-section); }
+.page > section + .hero { margin-top: var(--pad-section); }
+.page > section:last-of-type { padding-bottom: var(--pad-section); }
+.page > section > .kicker { margin-bottom: 6px; }
+.page > section > h2 { margin: 0 0 14px; }
+.page > section > p.lede { margin-bottom: 20px; }
+.page > section > .grid-2, .page > section > .grid-3 { margin-bottom: 10px; }
+.page > section > .actions { margin-top: 24px; }
 
 /* RESET */
 *, *::before, *::after { box-sizing: border-box; }
@@ -145,6 +157,17 @@ a.lang__item:hover { background: rgba(245,245,240,0.1); }
 .card.hero .point p, .card.hero p { color: #CFCFC6; }
 .card.hero h3 { color: var(--paper); }
 .card .list-check li:last-child { border-bottom: 0; }
+
+/* Métricas de rendimiento (estrategia) */
+.rendimiento-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: var(--gap); }
+@media (max-width: 650px) { .rendimiento-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+.rendimiento-card { padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--white); }
+.rendimiento-card .k { font: 400 10px/1.3 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin: 0 0 4px; }
+.rendimiento-card .v { font: 600 26px/1.1 var(--mono); letter-spacing: -0.02em; margin: 0; }
+.rendimiento-card .v.lime { color: var(--lime); }
+.rendimiento-card .v.neg { color: #A3160B; }
+.rendimiento-card .ref { font: 400 11px/1.3 var(--mono); color: var(--text-2); display: block; margin-top: 3px; }
+.rendimiento-context { margin-top: 16px; font-size: 13px; color: var(--muted); }
 .site-footer .footer-nav { display: flex; flex-wrap: wrap; gap: 4px 18px; align-content: start; }
 .site-footer .disclaimer { flex: 1 1 100%; padding-top: 16px; border-top: 1px solid var(--line); font-size: 12px; line-height: 1.55; }
 .site-footer .disclaimer h3 { font: 500 12px/1.4 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 8px; }
