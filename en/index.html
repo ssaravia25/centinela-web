@@ -7,7 +7,7 @@
   <title>Centinela · Systematic multi-asset investing</title>
   <meta name="description" content="A clearer way to invest. A systematic multi-asset strategy, low-cost ETFs and a structured reading of the market to invest with sounder judgement. Start for free." />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#0A0E14" />
+  <meta name="theme-color" content="#0A0A0A" />
   <link rel="canonical" href="https://centinelaresearch.com/en/" />
   <link rel="alternate" hreflang="es" href="https://centinelaresearch.com/" />
   <link rel="alternate" hreflang="en" href="https://centinelaresearch.com/en/" />
@@ -27,37 +27,27 @@
   <meta property="og:locale:alternate" content="de_DE" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <!-- Favicon (SVG inline: escudo/centinela) -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A0E14'/%3E%3Cpath d='M16 5l8 3v7c0 5-3.4 9.2-8 11-4.6-1.8-8-6-8-11V8l8-3z' fill='none' stroke='%233FB8AE' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M16 12v8M12 16h8' stroke='%233FB8AE' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <!-- Favicon (SVG inline: punto lime sobre negro) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230A0A0A'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23E0FF00'/%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="/assets/css/styles.css" />
-  <!-- Sin JS no hay reveal-on-scroll: el contenido tiene que verse igual. -->
-  <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
   <script src="/assets/js/main.js" defer></script>
   <!-- #endinclude head -->
 </head>
 <body>
-  <!-- Fondo atmosférico: rejilla de radar + glows -->
-  <div class="bg-field" aria-hidden="true">
-    <div class="bg-grid"></div>
-    <div class="bg-glow bg-glow--1"></div>
-    <div class="bg-glow bg-glow--2"></div>
-    <div class="bg-grain"></div>
-  </div>
-
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="shell">
   <!-- #include nav -->
   <!-- ===================== NAV ===================== -->
-  <header class="nav" id="top">
-    <a class="nav__brand" href="/en/" aria-label="Centinela — home">
-      <svg class="nav__mark" width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">
-        <path d="M16 4l9 3.4v7.7c0 5.6-3.8 10.3-9 12.2-5.2-1.9-9-6.6-9-12.2V7.4L16 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
-        <path d="M16 11.5v9M11.5 16h9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-      </svg>
+  <header class="topbar" id="top">
+    <a class="brand" href="/en/" aria-label="Centinela — home">
+      <span class="mark" aria-hidden="true"></span>
       <span>Centinela</span>
+      <small>ACCESS</small>
     </a>
-    <nav class="nav__links" aria-label="Main navigation">
+    <nav class="nav" aria-label="Main navigation">
       <a href="/en/" data-nav="home" aria-current="page">Home</a>
       <a href="/en/newsletter" data-nav="newsletter">Newsletter</a>
       <a href="/en/strategy" data-nav="estrategia">Strategy</a>
@@ -69,301 +59,250 @@
       <a class="lang__item" href="/it/" hreflang="it" lang="it" title="Italiano" aria-label="Italiano">IT</a>
       <a class="lang__item" href="/de/" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch">DE</a>
     </nav>
-    <div class="nav__actions">
-      <a class="btn btn--solid" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Start for free</a>
-    </div>
-    <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
   </header>
-
-  <div class="nav__mobile" hidden>
-    <a href="/en/" data-nav="home" aria-current="page">Home</a>
-    <a href="/en/newsletter" data-nav="newsletter">Newsletter</a>
-    <a href="/en/strategy" data-nav="estrategia">Strategy</a>
-    <a href="/en/about" data-nav="sobre">About Centinela</a>
-    <a class="btn btn--solid" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Start for free</a>
-  </div>
   <!-- #endinclude nav -->
 
-  <main>
+  <main id="main">
     <!-- ===================== HERO ===================== -->
-    <section class="hero">
-      <div class="hero__inner">
-        <p class="eyebrow reveal" data-d="0">Systematic multi-asset investing</p>
-        <h1 class="hero__title reveal" data-d="1">
-          A clearer way<br /><em>to invest.</em>
-        </h1>
-        <p class="hero__lead reveal" data-d="2">
-          At Centinela we share a systematic view of investing, based on low-cost ETFs and
-          a structured reading of the market, to help you better understand how to invest
-          and manage risk with sounder judgement.
-        </p>
-
-        <div class="hero__stats reveal" data-d="3">
-          <div class="stat">
-            <span class="stat__num pos">+14.0%</span>
-            <span class="stat__lbl">Centinela · annual CAGR (2020–2026)</span>
-          </div>
-          <div class="stat">
-            <span class="stat__num">−13.4%</span>
-            <span class="stat__lbl">Max. drawdown · SPY −33.7%</span>
-          </div>
-          <div class="stat">
-            <span class="stat__num">1.05</span>
-            <span class="stat__lbl">Sharpe · SPY 0.65</span>
-          </div>
-        </div>
-
-        <div class="hero__join reveal" data-d="4">
-          <a class="btn btn--solid btn--lg" href="/en/waitlist" data-cta="access">Join the waitlist</a>
-          <p class="hero__promo">Register your interest: the first 100 users to sign up will get a 50% discount.</p>
-        </div>
+    <section class="hero landing-hero">
+      <span class="kicker">We support you so that you understand how to invest with sounder judgement</span>
+      <h1>A clearer way<br /><em>to invest.</em></h1>
+      <p class="lede">At Centinela we share a systematic view of investing, based on low-cost ETFs and a structured reading of the market, to help you better understand how to invest and manage risk with sounder judgement.</p>
+      <div class="grid-3">
+          <div><p class="metric num">+14.0%</p><span class="kicker">Centinela · annual CAGR (2020–2026)</span></div>
+          <div><p class="metric num">−13.4%</p><span class="kicker">Max. drawdown · SPY −33.7%</span></div>
+          <div><p class="metric num">1.05</p><span class="kicker">Sharpe · SPY 0.65</span></div>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="/en/waitlist" data-cta="access">Join the waitlist</a>
+        <p class="access-note">Register your interest: the first 100 users to sign up will get a 50% discount.</p>
       </div>
     </section>
 
-    <!-- ===================== PROBLEMA ===================== -->
-    <section class="section problema" id="problema">
-      <div class="wrap">
-        <span class="tag reveal">The problem</span>
-        <h2 class="section__title reveal">Most people invest with less clarity than they think.</h2>
-        <p class="section__lead reveal">
-          Many investors end up in products with high fees, poorly structured decisions or
-          strategies they never fully understand. With so much on offer, so much noise and
-          so little time, investing with sound judgement becomes harder than it should be.
-        </p>
-        <ul class="cards cards--3">
-          <li class="card reveal">
-            <span class="card__idx">01</span>
+    <div class="page stack">
+      <!-- ===================== PROBLEMA ===================== -->
+      <section class="stack" id="problema">
+        <div>
+          <span class="kicker">The problem</span>
+          <h2 class="title-md">Most people invest with less clarity than they think.</h2>
+          <p class="lede">Many investors end up in products with high fees, poorly structured decisions or strategies they never fully understand. With so much on offer, so much noise and so little time, investing with sound judgement becomes harder than it should be.</p>
+        </div>
+        <ul class="points grid-3">
+          <li class="card point">
+            <span class="kicker">01</span>
             <h3>Expensive funds</h3>
             <p>Actively managed products that rarely beat the market over the long term, yet keep high cost structures.</p>
           </li>
-          <li class="card reveal">
-            <span class="card__idx">02</span>
+          <li class="card point">
+            <span class="kicker">02</span>
             <h3>Too much noise</h3>
             <p>Too much information, too many options and too little context to decide calmly and sensibly.</p>
           </li>
-          <li class="card reveal">
-            <span class="card__idx">03</span>
+          <li class="card point">
+            <span class="kicker">03</span>
             <h3>No time, no method</h3>
             <p>People with a genuine interest in investing better, but without the time or technical depth to build a solid routine on their own.</p>
           </li>
         </ul>
-        <div class="cta-row reveal">
-          <a class="btn btn--line" href="#que-es">See how we do it</a>
-        </div>
-      </div>
-    </section>
+        <div class="actions"><a class="btn btn-dark" href="/en/strategy">See how we do it</a></div>
+      </section>
 
-    <!-- ===================== QUÉ ES ===================== -->
-    <section class="section estrategia" id="que-es">
-      <div class="wrap grid-2">
-        <div class="grid-2__text">
-          <span class="tag reveal">What Centinela is</span>
-          <h2 class="section__title reveal">A strategy to help you invest with method.</h2>
-          <p class="section__lead reveal">
-            Centinela is a multi-asset investment strategy designed to combine low-cost ETFs,
-            a proprietary methodology, discipline and a structured reading of the market. We
-            share the logic behind every decision so you understand what is done and why.
-          </p>
-          <a class="btn btn--line reveal" href="/en/strategy">Understand the strategy</a>
+      <!-- ===================== QUÉ ES ===================== -->
+      <section class="grid" id="que-es">
+        <div class="card">
+          <span class="kicker">What Centinela is</span>
+          <h2 class="title-md">A strategy to invest with method.</h2>
+          <p class="text-2">Centinela is a multi-asset investment strategy designed to combine low-cost ETFs, a proprietary methodology, discipline and a structured reading of the market. We share the logic behind every decision so you understand what is done and why.</p>
+          <div class="actions"><a class="btn btn-dark" href="/en/strategy">Understand the strategy</a></div>
         </div>
-        <ul class="feature-list reveal">
-          <li><span class="feature-list__dot"></span> Systematic, rules-based strategy.</li>
-          <li><span class="feature-list__dot"></span> Liquid, low-cost ETFs.</li>
-          <li><span class="feature-list__dot"></span> Transparency and continuous updates.</li>
-          <li><span class="feature-list__dot"></span> Proprietary methodology and clear rules.</li>
+        <div class="card soft">
+          <ul class="list-check">
+          <li>Systematic, rules-based strategy.</li>
+          <li>Liquid, low-cost ETFs.</li>
+          <li>Independence from banks and asset managers.</li>
+          <li>Transparency and continuous monitoring.</li>
+          <li>Proprietary methodology and clear rules.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===================== CÓMO FUNCIONA ===================== -->
+      <section class="stack" id="metodo">
+        <div>
+          <span class="kicker">How it works</span>
+          <h2 class="title-md">Designed for different economic environments.</h2>
+          <p class="lede">No asset works well all the time. That is why the portfolio combines blocks that respond differently to growth, recession, inflation and episodes of extreme volatility. On that foundation we apply momentum signals, trend filters and disciplined rebalancing, with clear rules and continuous monitoring.</p>
+        </div>
+        <div class="grid-2">
+        <article class="card point">
+          <h3>Growth</h3>
+          <p>Sustained expansion with contained inflation. Captured through global equities.</p>
+          <details>
+            <summary>See how it behaves</summary>
+            <svg viewBox="0 0 240 90" role="img" aria-label="In growth, equities rise steadily">
+              <line x1="12" y1="78" x2="228" y2="78" stroke="#D9D9D2" stroke-width="1"/><polyline points="12,70 52,62 92,55 132,44 172,33 212,20 228,13" fill="none" stroke="#1F8A4C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="228" cy="13" r="3" fill="#1F8A4C"/>
+            </svg>
+            <p class="cycle-cap">Global <b>equities</b> lead when the economy grows.</p>
+          </details>
+        </article>
+        <article class="card point">
+          <h3>Recession / deflation</h3>
+          <p>Credit contraction and flight to quality. Bonds act as a safe haven.</p>
+          <details>
+            <summary>See how it behaves</summary>
+            <svg viewBox="0 0 240 90" role="img" aria-label="In a recession, stocks fall and bonds rise as a safe haven">
+              <line x1="12" y1="78" x2="228" y2="78" stroke="#D9D9D2" stroke-width="1"/><polyline points="12,26 52,35 92,46 132,56 172,64 212,70 228,73" fill="none" stroke="#A3160B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><polyline points="12,58 52,52 92,45 132,37 172,29 212,21 228,17" fill="none" stroke="#0A0A0A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <p class="cycle-cap"><b>Bonds</b> act as a safe haven while the <b>stock market</b> falls.</p>
+          </details>
+        </article>
+        <article class="card point">
+          <h3>Inflation / debasement</h3>
+          <p>Paper money erodes. Gold and commodities preserve real value.</p>
+          <details>
+            <summary>See how it behaves</summary>
+            <svg viewBox="0 0 240 90" role="img" aria-label="With inflation, gold and commodities rise while cash loses value">
+              <line x1="12" y1="78" x2="228" y2="78" stroke="#D9D9D2" stroke-width="1"/><polyline points="12,64 52,56 92,47 132,37 172,27 212,17 228,13" fill="none" stroke="#8A6D00" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><polyline points="12,34 228,60" fill="none" stroke="#5C5C57" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
+            </svg>
+            <p class="cycle-cap"><b>Gold and commodities</b> preserve value while <b>cash</b> erodes.</p>
+          </details>
+        </article>
+        <article class="card point">
+          <h3>Extreme volatility</h3>
+          <p>Crises and black swans. Hedges work like insurance in extreme events.</p>
+          <details>
+            <summary>See how it behaves</summary>
+            <svg viewBox="0 0 240 90" role="img" aria-label="In a crash, stocks plunge and hedges shoot up">
+              <line x1="12" y1="78" x2="228" y2="78" stroke="#D9D9D2" stroke-width="1"/><polyline points="12,24 60,22 100,30 128,58 150,70 190,66 228,67" fill="none" stroke="#A3160B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><polyline points="12,58 60,56 100,51 128,30 150,15 190,21 228,24" fill="none" stroke="#0A0A0A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="150" cy="15" r="3" fill="#0A0A0A"/>
+            </svg>
+            <p class="cycle-cap"><b>Hedges</b> soar just as the <b>stock market</b> plunges: they act as insurance.</p>
+          </details>
+        </article>
+        </div>
+        <h3>The four pillars of the method</h3>
+        <ol class="points grid-2">
+        <li class="card point">
+          <span class="kicker">01</span>
+          <h3>Diversification across cycles.</h3>
+          <p>Permanent blocks covering every economic regime.</p>
+        </li>
+        <li class="card point">
+          <span class="kicker">02</span>
+          <h3>Momentum selection.</h3>
+          <p>Within each block, the assets with the greatest relative strength.</p>
+        </li>
+        <li class="card point">
+          <span class="kicker">03</span>
+          <h3>Trend filter.</h3>
+          <p>If an asset deteriorates, risk is reduced until it regains strength.</p>
+        </li>
+        <li class="card point">
+          <span class="kicker">04</span>
+          <h3>Monthly rebalancing.</h3>
+          <p>A review with explicit rules and automatic alerts.</p>
+        </li>
+        </ol>
+        <div class="actions"><a class="btn btn-dark" href="/en/strategy">Understand the full method</a></div>
+      </section>
+
+      <!-- ===================== CÓMO EMPEZAR / PLANES ===================== -->
+      <section class="stack" id="empezar">
+        <div>
+          <span class="kicker">How to start</span>
+          <h2 class="title-md">Two ways into Centinela.</h2>
+          <p class="lede">Start with the free newsletter to understand the philosophy and the market context. When you want to get closer to the strategy and to following it, move up to <em>Centinela Access</em>.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Newsletter</h3>
+            <p class="metric num">Free</p>
+            <p class="text-2">The gateway to Centinela. Short, clear and useful for understanding the market and building a portfolio with sounder judgement.</p>
+            <ul class="list-check">
+            <li>The philosophy: cycles, momentum and volatility</li>
+            <li>Market context, without recommendations</li>
+            <li>“Debunking myths” about investing</li>
+            <li>Strategy KPIs</li>
+            </ul>
+            <div class="actions"><a class="btn btn-block" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Start for free</a></div>
+          </article>
+          <article class="card hero">
+            <span class="badge badge-lime">Premium</span>
+            <h3>Centinela Access</h3>
+            <p class="metric num">€29<small>/month · €180/year on offer</small></p>
+            <p>For those who no longer just want to learn, but to follow the strategy, the portfolios and how they evolve.</p>
+            <ul class="list-check">
+            <li>Portfolio tracking</li>
+            <li>Monthly rebalancing and target portfolio weights</li>
+            <li>Positioning changes and the rationale behind them</li>
+            <li>Access to the strategy’s operating logic</li>
+            <li>Alerts and orders to follow the strategy</li>
+            </ul>
+            <div class="actions"><a class="btn btn-primary btn-block" href="/en/waitlist" data-cta="access">Request access</a></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===================== ¿ENCAJA? ===================== -->
+      <section class="card audience" id="encaja">
+        <span class="kicker">Fit</span>
+        <h2 class="title-md">Is Centinela right for you?</h2>
+        <ul class="list-check">
+          <li>You have a portfolio and want to give it more method.</li>
+          <li>You save regularly and think long term.</li>
+          <li>You prefer clear rules to impulsive decisions.</li>
+          <li>You want to understand what you do and why you do it.</li>
         </ul>
-      </div>
-    </section>
-
-    <!-- ===================== CÓMO FUNCIONA ===================== -->
-    <section class="section metodo" id="metodo">
-      <div class="wrap">
-        <span class="tag reveal">How it works</span>
-        <h2 class="section__title reveal">Designed for different economic environments.</h2>
-        <p class="section__lead reveal">
-          No asset works well all the time. That is why the portfolio combines blocks that
-          respond differently to growth, recession, inflation and episodes of extreme
-          volatility. On that foundation we apply momentum signals, trend filters and
-          disciplined rebalancing, with clear rules and continuous monitoring.
-        </p>
-
-        <div class="cycles">
-          <article class="cycle reveal">
-            <h3>Growth</h3>
-            <p>Sustained expansion with contained inflation. Captured through global equities.</p>
-            <details class="cycle__more">
-              <summary>See how it behaves</summary>
-              <div class="cycle__chart">
-                <svg viewBox="0 0 240 90" role="img" aria-label="In growth, equities rise steadily">
-                  <line x1="12" y1="78" x2="228" y2="78" stroke="rgba(180,205,220,0.14)" stroke-width="1"/>
-                  <polyline points="12,70 52,62 92,55 132,44 172,33 212,20 228,13" fill="none" stroke="#57C98A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-                  <circle cx="228" cy="13" r="3" fill="#57C98A"/>
-                </svg>
-                <p class="cycle__cap">Global <b style="color:#57C98A">equities</b> lead when the economy grows.</p>
-              </div>
-            </details>
-          </article>
-          <article class="cycle reveal">
-            <h3>Recession / deflation</h3>
-            <p>Credit contraction and flight to quality. Bonds act as a safe haven.</p>
-            <details class="cycle__more">
-              <summary>See how it behaves</summary>
-              <div class="cycle__chart">
-                <svg viewBox="0 0 240 90" role="img" aria-label="In a recession, stocks fall and bonds rise as a safe haven">
-                  <line x1="12" y1="78" x2="228" y2="78" stroke="rgba(180,205,220,0.14)" stroke-width="1"/>
-                  <polyline points="12,26 52,35 92,46 132,56 172,64 212,70 228,73" fill="none" stroke="#E07A72" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-                  <polyline points="12,58 52,52 92,45 132,37 172,29 212,21 228,17" fill="none" stroke="#3FB8AE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                <p class="cycle__cap"><b style="color:#3FB8AE">Bonds</b> act as a safe haven while the <b style="color:#E07A72">stock market</b> falls.</p>
-              </div>
-            </details>
-          </article>
-          <article class="cycle reveal">
-            <h3>Inflation / debasement</h3>
-            <p>Paper money erodes. Gold and commodities preserve real value.</p>
-            <details class="cycle__more">
-              <summary>See how it behaves</summary>
-              <div class="cycle__chart">
-                <svg viewBox="0 0 240 90" role="img" aria-label="With inflation, gold and commodities rise while cash loses value">
-                  <line x1="12" y1="78" x2="228" y2="78" stroke="rgba(180,205,220,0.14)" stroke-width="1"/>
-                  <polyline points="12,64 52,56 92,47 132,37 172,27 212,17 228,13" fill="none" stroke="#C9A96A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-                  <polyline points="12,34 228,60" fill="none" stroke="#7C8794" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
-                </svg>
-                <p class="cycle__cap"><b style="color:#C9A96A">Gold and commodities</b> preserve value while <b style="color:#7C8794">cash</b> erodes.</p>
-              </div>
-            </details>
-          </article>
-          <article class="cycle reveal">
-            <h3>Extreme volatility</h3>
-            <p>Crises and black swans. Hedges work like insurance in extreme events.</p>
-            <details class="cycle__more">
-              <summary>See how it behaves</summary>
-              <div class="cycle__chart">
-                <svg viewBox="0 0 240 90" role="img" aria-label="In a crash, stocks plunge and hedges shoot up">
-                  <line x1="12" y1="78" x2="228" y2="78" stroke="rgba(180,205,220,0.14)" stroke-width="1"/>
-                  <polyline points="12,24 60,22 100,30 128,58 150,70 190,66 228,67" fill="none" stroke="#E07A72" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-                  <polyline points="12,58 60,56 100,51 128,30 150,15 190,21 228,24" fill="none" stroke="#3FB8AE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-                  <circle cx="150" cy="15" r="3" fill="#3FB8AE"/>
-                </svg>
-                <p class="cycle__cap"><b style="color:#3FB8AE">Hedges</b> soar just as the <b style="color:#E07A72">stock market</b> plunges: they act as insurance.</p>
-              </div>
-            </details>
-          </article>
+        <div class="row">
+          <p>Centinela is designed for people with intermediate knowledge of the markets, a stable income and the capacity to save, who want to invest with sounder judgement and follow a clear methodology.</p>
+          <a class="btn btn-dark" href="/en/waitlist" data-cta="access">Join the waitlist</a>
         </div>
+      </section>
 
-        <div class="pillars">
-          <h3 class="pillars__title reveal">The four pillars of the method</h3>
-          <ol class="pillars__list">
-            <li class="reveal"><span class="pillars__n">1</span><div><b>Diversification across cycles.</b> Permanent blocks covering every economic regime.</div></li>
-            <li class="reveal"><span class="pillars__n">2</span><div><b>Momentum selection.</b> Within each block, the assets with the greatest relative strength.</div></li>
-            <li class="reveal"><span class="pillars__n">3</span><div><b>Trend filter.</b> If an asset deteriorates, risk is reduced until it regains strength.</div></li>
-            <li class="reveal"><span class="pillars__n">4</span><div><b>Monthly rebalancing.</b> A review with explicit rules and automatic alerts.</div></li>
-          </ol>
-        </div>
-
-        <div class="cta-row reveal">
-          <a class="btn btn--line" href="/en/strategy">Understand the full method</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== CÓMO EMPEZAR / PLANES ===================== -->
-    <section class="section planes" id="empezar">
-      <div class="wrap">
-        <span class="tag reveal">How to start</span>
-        <h2 class="section__title reveal">Two ways into Centinela.</h2>
-        <p class="section__lead reveal">
-          Start with the free newsletter to understand the philosophy and the market context.
-          When you want to get closer to the strategy, move up to
-          <em>Centinela Access</em>.
-        </p>
-
-        <div class="plans">
-          <article class="plan reveal">
-            <header class="plan__head">
-              <h3>Newsletter</h3>
-              <p class="plan__price"><span>Free</span></p>
-            </header>
-            <p class="plan__desc">The gateway to Centinela. Short, clear and useful for understanding the market and building a portfolio with sounder judgement.</p>
-            <ul class="plan__list">
-              <li>The philosophy: cycles, momentum and volatility</li>
-              <li>Market context, without recommendations</li>
-              <li>“Debunking myths” about investing</li>
-              <li>Strategy KPIs</li>
-            </ul>
-            <a class="btn btn--line btn--block" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Start for free</a>
-          </article>
-
-          <article class="plan plan--pro reveal">
-            <span class="plan__badge">Premium</span>
-            <header class="plan__head">
-              <h3>Centinela Access</h3>
-              <p class="plan__price"><span>€29</span><small>/month · €180/year on offer</small></p>
-            </header>
-            <p class="plan__desc">For those who no longer just want to learn, but to follow the strategy, the portfolios and how they evolve.</p>
-            <ul class="plan__list">
-              <li>Portfolio tracking</li>
-              <li>Monthly rebalancing and target portfolio weights</li>
-              <li>Positioning changes and the rationale behind them</li>
-              <li>Access to the strategy’s operating logic</li>
-              <li>Alerts and orders to follow the strategy</li>
-              <li>Access to the Centinela community</li>
-            </ul>
-            <a class="btn btn--solid btn--block" href="/en/waitlist" data-cta="access">Request access</a>
-          </article>
-        </div>
-      </div>
-    </section>
+      <!-- ===================== CIERRE ===================== -->
+      <section class="card soft" id="cierre">
+        <h2>Start for free.</h2>
+        <p>Subscribe to the Centinela newsletter and receive the next edition in your inbox. You can unsubscribe whenever you like.</p>
+        <div class="actions"><a class="btn btn-primary" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Subscribe for free</a></div>
+      </section>
+    </div>
   </main>
 
   <!-- #include footer -->
   <!-- ===================== FOOTER ===================== -->
-  <footer class="footer">
-    <div class="wrap footer__grid">
-      <div class="footer__brand">
-        <a class="nav__brand" href="/en/">
-          <svg class="nav__mark" width="24" height="24" viewBox="0 0 32 32" aria-hidden="true">
-            <path d="M16 4l9 3.4v7.7c0 5.6-3.8 10.3-9 12.2-5.2-1.9-9-6.6-9-12.2V7.4L16 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
-            <path d="M16 11.5v9M11.5 16h9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-          </svg>
-          <span>Centinela</span>
-        </a>
-        <p class="footer__by">With the support of <strong>SFinance</strong>.</p>
-      </div>
-      <nav class="footer__nav" aria-label="Footer">
-        <a href="/en/newsletter">Newsletter</a>
-        <a href="/en/strategy">Strategy</a>
-        <a href="/en/about">About Centinela</a>
-        <a href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Start for free</a>
-      </nav>
+  <footer class="site-footer">
+    <div>
+      <p class="footer__by">With the support of <strong>SFinance</strong>.</p>
+      <p>© <span id="year">2026</span> Centinela. All rights reserved.</p>
     </div>
-    <div class="wrap footer__legal">
-      <div class="disclaimer">
-        <h3>Disclaimer</h3>
-        <p>
-          All information and opinions provided on this page, in our newsletters and in our
-          posts are purely educational or informative in nature and do not constitute
-          investment advice.
-        </p>
-        <p class="disclaimer__ref">Real Decreto-Ley 14/2018, de 28 de septiembre · Real Decreto 1464/2018, de 21 de diciembre.</p>
-        <p>
-          The Centinela Research team accepts no responsibility for any improper use of this
-          information and these opinions. Before investing through a real personal and/or
-          professional account, you should obtain appropriate information or delegate the task
-          to a duly qualified professional.
-        </p>
-        <p>
-          Past returns and backtest results do not guarantee future returns. Investing involves
-          the risk of losing capital.
-        </p>
-        <p class="disclaimer__strong">For your own good, don't invest if you don't know what you're doing.</p>
-        <p>This is a translation. In case of discrepancy, the Spanish version prevails.</p>
-      </div>
-      <p class="footer__copy">© <span id="year">2026</span> Centinela. All rights reserved.</p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="/en/newsletter">Newsletter</a>
+      <a href="/en/strategy">Strategy</a>
+      <a href="/en/about">About Centinela</a>
+      <a href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Start for free</a>
+    </nav>
+    <div class="disclaimer muted">
+      <h3>Disclaimer</h3>
+      <p>
+        All information and opinions provided on this page, in our newsletters and in our
+        posts are purely educational or informative in nature and do not constitute
+        investment advice.
+      </p>
+      <p class="disclaimer__ref">Real Decreto-Ley 14/2018, de 28 de septiembre · Real Decreto 1464/2018, de 21 de diciembre.</p>
+      <p>
+        The Centinela Research team accepts no responsibility for any improper use of this
+        information and these opinions. Before investing through a real personal and/or
+        professional account, you should obtain appropriate information or delegate the task
+        to a duly qualified professional.
+      </p>
+      <p>
+        Past returns and backtest results do not guarantee future returns. Investing involves
+        the risk of losing capital.
+      </p>
+      <p class="disclaimer__strong">For your own good, don't invest if you don't know what you're doing.</p>
+      <p>This is a translation. In case of discrepancy, the Spanish version prevails.</p>
     </div>
   </footer>
   <!-- #endinclude footer -->
+  </div>
 </body>
 </html>

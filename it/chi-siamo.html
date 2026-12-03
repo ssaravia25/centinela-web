@@ -7,7 +7,7 @@
   <title>Chi siamo · Filosofia e valori di Centinela</title>
   <meta name="description" content="Momentum, disciplina, indipendenza e integrità. Centinela nasce dall&#x27;idea di capire meglio il mercato per prendere decisioni di investimento con più criterio." />
   <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#0A0E14" />
+  <meta name="theme-color" content="#0A0A0A" />
   <link rel="canonical" href="https://centinelaresearch.com/it/chi-siamo" />
   <link rel="alternate" hreflang="es" href="https://centinelaresearch.com/sobre-centinela" />
   <link rel="alternate" hreflang="en" href="https://centinelaresearch.com/en/about" />
@@ -27,14 +27,12 @@
   <meta property="og:locale:alternate" content="de_DE" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <!-- Favicon (SVG inline: escudo/centinela) -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A0E14'/%3E%3Cpath d='M16 5l8 3v7c0 5-3.4 9.2-8 11-4.6-1.8-8-6-8-11V8l8-3z' fill='none' stroke='%233FB8AE' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M16 12v8M12 16h8' stroke='%233FB8AE' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <!-- Favicon (SVG inline: punto lime sobre negro) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230A0A0A'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23E0FF00'/%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="/assets/css/styles.css" />
-  <!-- Sin JS no hay reveal-on-scroll: el contenido tiene que verse igual. -->
-  <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
   <script src="/assets/js/main.js" defer></script>
   <!-- #endinclude head -->
 </head>
@@ -48,15 +46,13 @@
 
   <!-- #include nav -->
   <!-- ===================== NAV ===================== -->
-  <header class="nav" id="top">
-    <a class="nav__brand" href="/it/" aria-label="Centinela — home">
-      <svg class="nav__mark" width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">
-        <path d="M16 4l9 3.4v7.7c0 5.6-3.8 10.3-9 12.2-5.2-1.9-9-6.6-9-12.2V7.4L16 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
-        <path d="M16 11.5v9M11.5 16h9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-      </svg>
+  <header class="topbar" id="top">
+    <a class="brand" href="/it/" aria-label="Centinela — home">
+      <span class="mark" aria-hidden="true"></span>
       <span>Centinela</span>
+      <small>ACCESS</small>
     </a>
-    <nav class="nav__links" aria-label="Navigazione principale">
+    <nav class="nav" aria-label="Navigazione principale">
       <a href="/it/" data-nav="home">Home</a>
       <a href="/it/newsletter" data-nav="newsletter">Newsletter</a>
       <a href="/it/strategia" data-nav="estrategia">Strategia</a>
@@ -68,21 +64,7 @@
       <span class="lang__item" aria-current="true" lang="it" title="Italiano">IT</span>
       <a class="lang__item" href="/de/ueber-centinela" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch">DE</a>
     </nav>
-    <div class="nav__actions">
-      <a class="btn btn--solid" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Inizia gratis</a>
-    </div>
-    <button class="nav__toggle" aria-label="Apri menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
   </header>
-
-  <div class="nav__mobile" hidden>
-    <a href="/it/" data-nav="home">Home</a>
-    <a href="/it/newsletter" data-nav="newsletter">Newsletter</a>
-    <a href="/it/strategia" data-nav="estrategia">Strategia</a>
-    <a href="/it/chi-siamo" data-nav="sobre" aria-current="page">Chi siamo</a>
-    <a class="btn btn--solid" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Inizia gratis</a>
-  </div>
   <!-- #endinclude nav -->
 
   <main>
@@ -147,48 +129,37 @@
 
   <!-- #include footer -->
   <!-- ===================== FOOTER ===================== -->
-  <footer class="footer">
-    <div class="wrap footer__grid">
-      <div class="footer__brand">
-        <a class="nav__brand" href="/it/">
-          <svg class="nav__mark" width="24" height="24" viewBox="0 0 32 32" aria-hidden="true">
-            <path d="M16 4l9 3.4v7.7c0 5.6-3.8 10.3-9 12.2-5.2-1.9-9-6.6-9-12.2V7.4L16 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
-            <path d="M16 11.5v9M11.5 16h9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-          </svg>
-          <span>Centinela</span>
-        </a>
-        <p class="footer__by">Con il supporto di <strong>SFinance</strong>.</p>
-      </div>
-      <nav class="footer__nav" aria-label="Piè di pagina">
-        <a href="/it/newsletter">Newsletter</a>
-        <a href="/it/strategia">Strategia</a>
-        <a href="/it/chi-siamo">Chi siamo</a>
-        <a href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Inizia gratis</a>
-      </nav>
+  <footer class="site-footer">
+    <div>
+      <p class="footer__by">Con il supporto di <strong>SFinance</strong>.</p>
+      <p>© <span id="year">2026</span> Centinela. Tutti i diritti riservati.</p>
     </div>
-    <div class="wrap footer__legal">
-      <div class="disclaimer">
-        <h3>Esclusione di responsabilità</h3>
-        <p>
-          Tutte le informazioni e le opinioni offerte in questa pagina, nelle nostre newsletter
-          e nei nostri post hanno carattere esclusivamente divulgativo o informativo e non
-          costituiscono consulenza in materia di investimenti.
-        </p>
-        <p class="disclaimer__ref">Real Decreto-Ley 14/2018, de 28 de septiembre · Real Decreto 1464/2018, de 21 de diciembre.</p>
-        <p>
-          Il team di Centinela Research non è responsabile dell'uso improprio di tali
-          informazioni e opinioni. Prima di investire tramite un conto reale, personale e/o
-          professionale, è necessario informarsi in modo adeguato o affidare il compito a un
-          professionista debitamente qualificato.
-        </p>
-        <p>
-          I rendimenti passati e i risultati dei backtest non garantiscono rendimenti futuri.
-          Investire comporta il rischio di perdita del capitale.
-        </p>
-        <p class="disclaimer__strong">Per il tuo bene, non investire se non sai quello che stai facendo.</p>
-        <p>Questa è una traduzione. In caso di discrepanza, prevale la versione spagnola.</p>
-      </div>
-      <p class="footer__copy">© <span id="year">2026</span> Centinela. Tutti i diritti riservati.</p>
+    <nav class="footer-nav" aria-label="Piè di pagina">
+      <a href="/it/newsletter">Newsletter</a>
+      <a href="/it/strategia">Strategia</a>
+      <a href="/it/chi-siamo">Chi siamo</a>
+      <a href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Inizia gratis</a>
+    </nav>
+    <div class="disclaimer muted">
+      <h3>Esclusione di responsabilità</h3>
+      <p>
+        Tutte le informazioni e le opinioni offerte in questa pagina, nelle nostre newsletter
+        e nei nostri post hanno carattere esclusivamente divulgativo o informativo e non
+        costituiscono consulenza in materia di investimenti.
+      </p>
+      <p class="disclaimer__ref">Real Decreto-Ley 14/2018, de 28 de septiembre · Real Decreto 1464/2018, de 21 de diciembre.</p>
+      <p>
+        Il team di Centinela Research non è responsabile dell'uso improprio di tali
+        informazioni e opinioni. Prima di investire tramite un conto reale, personale e/o
+        professionale, è necessario informarsi in modo adeguato o affidare il compito a un
+        professionista debitamente qualificato.
+      </p>
+      <p>
+        I rendimenti passati e i risultati dei backtest non garantiscono rendimenti futuri.
+        Investire comporta il rischio di perdita del capitale.
+      </p>
+      <p class="disclaimer__strong">Per il tuo bene, non investire se non sai quello che stai facendo.</p>
+      <p>Questa è una traduzione. In caso di discrepanza, prevale la versione spagnola.</p>
     </div>
   </footer>
   <!-- #endinclude footer -->
