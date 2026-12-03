@@ -37,13 +37,8 @@
   <!-- #endinclude head -->
 </head>
 <body>
-  <div class="bg-field" aria-hidden="true">
-    <div class="bg-grid"></div>
-    <div class="bg-glow bg-glow--1"></div>
-    <div class="bg-glow bg-glow--2"></div>
-    <div class="bg-grain"></div>
-  </div>
-
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div class="shell">
   <!-- #include nav -->
   <!-- ===================== NAV ===================== -->
   <header class="topbar" id="top">
@@ -68,35 +63,34 @@
   </header>
   <!-- #endinclude nav -->
 
-  <main>
-    <!-- ===================== WAITLIST HERO ===================== -->
-    <section class="page-hero page-hero--center">
-      <div class="wrap">
-        <span class="tag reveal">Centinela Access · Próximamente</span>
-        <h1 class="page-hero__title reveal">Súmate a la <em>waitlist.</em></h1>
-        <p class="page-hero__lead reveal">
-          Centinela Access todavía no está abierto al público. Déjanos tu interés y serás de
-          los primeros en entrar cuando abramos el acceso a la estrategia, las carteras y su
-          seguimiento.
-        </p>
+  <main id="main">
+    <div class="page">
+      <div class="hero landing-hero">
+        <span class="kicker">Centinela Access · Próximamente</span>
+        <h1>Súmate a la<br />waitlist.</h1>
+        <p class="lede">Centinela Access todavía no está abierto al público. Déjanos tu interés y serás de los primeros en entrar cuando abramos el acceso a la estrategia, las carteras y su seguimiento.</p>
+        <p class="access-note">Los primeros 100 usuarios registrados tendrán un 50% de descuento.</p>
+      </div>
+
+      <section id="unirme">
         <!-- Formulario → Google Sheets (Apps Script). Arranca oculto: main.js lo muestra
              solo si hay endpoint configurado; si no, queda el enlace a la newsletter. -->
-        <div class="wl reveal" id="unirme">
+        <div class="card wl" style="max-width:560px">
           <form class="wl__form" id="form-waitlist" novalidate hidden>
             <input type="hidden" name="form" value="waitlist" />
-            <p class="hp" aria-hidden="true">
+            <p class="sr-only" aria-hidden="true">
               <label for="wl-web">No rellenes este campo</label>
               <input type="text" id="wl-web" name="web" tabindex="-1" autocomplete="off" />
             </p>
-            <div class="field">
-              <label class="field__label" for="wl-nombre">Nombre</label>
-              <input class="field__input" type="text" id="wl-nombre" name="nombre" autocomplete="name" maxlength="120" required />
+            <div style="margin-bottom:14px">
+              <label style="font-weight:600" for="wl-nombre">Nombre</label>
+              <input style="display:block;width:100%;min-height:44px;margin-top:6px;padding:10px 12px;border:1px solid var(--field-border);border-radius:var(--radius-field);background:var(--white);font:500 15px/1.4 var(--font)" type="text" id="wl-nombre" name="nombre" autocomplete="name" maxlength="120" required />
             </div>
-            <div class="field">
-              <label class="field__label" for="wl-email">Email</label>
-              <input class="field__input" type="email" id="wl-email" name="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="254" required />
+            <div style="margin-bottom:14px">
+              <label style="font-weight:600" for="wl-email">Email</label>
+              <input style="display:block;width:100%;min-height:44px;margin-top:6px;padding:10px 12px;border:1px solid var(--field-border);border-radius:var(--radius-field);background:var(--white);font:500 15px/1.4 var(--font)" type="email" id="wl-email" name="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="254" required />
             </div>
-            <label class="consent">
+            <label style="display:flex;gap:10px;align-items:flex-start;margin:6px 0 14px;font-size:14px">
               <input type="checkbox" name="consent" value="si" required />
               <span>Acepto que Centinela use mi nombre y mi email para avisarme cuando abra Centinela Access. No es una suscripción a la newsletter.</span>
             </label>
@@ -117,46 +111,40 @@
               </dl>
             </details>
             <!-- #endinclude aviso -->
-            <p class="wl__msg" role="alert" hidden></p>
-            <button class="btn btn--solid btn--lg btn--block" type="submit">Súmate a la waitlist</button>
+            <p class="wl__msg" role="alert" style="padding:10px 12px;border:1px solid var(--error-line);border-radius:var(--radius-field);background:var(--error-bg);color:var(--error)" hidden></p>
+            <button class="btn btn-primary btn-block" type="submit">Súmate a la waitlist</button>
           </form>
 
-          <div class="wl__ok" tabindex="-1" hidden>
+          <div class="wl__ok" tabindex="-1" style="padding:14px;border:1px solid var(--ok-line);border-radius:var(--radius-field);background:var(--ok-bg)" hidden>
             <h2>Ya estás en la lista.</h2>
             <p>Te escribiremos en cuanto abramos Centinela Access. Mientras tanto, la newsletter gratuita es la mejor forma de conocer cómo pensamos.</p>
-            <a class="btn btn--line" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Ir a la newsletter</a>
+            <a class="btn" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Ir a la newsletter</a>
           </div>
 
           <div class="wl__fallback">
             <p>De momento gestionamos la lista a través de la newsletter: apúntate y te avisaremos en cuanto abramos plazas de Centinela Access.</p>
-            <a class="btn btn--solid btn--lg" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Súmate a la waitlist</a>
+            <a class="btn btn-primary" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Súmate a la waitlist</a>
           </div>
         </div>
-        <p class="wl__back reveal"><a href="/">Volver al inicio</a></p>
-      </div>
-    </section>
+        <p><a class="btn btn-ghost" href="/">Volver al inicio</a></p>
+      </section>
 
-    <!-- ===================== RECAP DE ACCESS ===================== -->
-    <section class="section section--tight" id="incluye">
-      <div class="wrap grid-2">
-        <div class="grid-2__text">
-          <span class="tag reveal">Qué tendrás</span>
-          <h2 class="section__title reveal">Lo que incluye Centinela Access.</h2>
-          <p class="section__lead reveal">
-            Para quien ya no quiere solo aprender, sino seguir la estrategia, las carteras y
-            su evolución con más profundidad.
-          </p>
-          <a class="btn btn--line reveal" href="/estrategia">Ver la estrategia</a>
+      <section id="incluye">
+        <span class="kicker">Qué tendrás</span>
+        <h2>Lo que incluye Centinela Access.</h2>
+        <p class="lede">Para quien ya no quiere solo aprender, sino seguir la estrategia, las carteras y su evolución con más profundidad.</p>
+        <div class="card">
+          <ul class="list-check">
+            <li>Seguimiento de las carteras.</li>
+            <li>Rebalanceo mensual y pesos objetivo.</li>
+            <li>Cambios de posicionamiento y su racional.</li>
+            <li>Alertas y órdenes para seguir la estrategia.</li>
+            <li>Acceso a la comunidad Centinela.</li>
+          </ul>
+          <a class="btn" href="/estrategia">Ver la estrategia</a>
         </div>
-        <ul class="feature-list reveal">
-          <li><span class="feature-list__dot"></span> Seguimiento de las carteras.</li>
-          <li><span class="feature-list__dot"></span> Rebalanceo mensual y pesos objetivo.</li>
-          <li><span class="feature-list__dot"></span> Cambios de posicionamiento y su racional.</li>
-          <li><span class="feature-list__dot"></span> Alertas y órdenes para seguir la estrategia.</li>
-          <li><span class="feature-list__dot"></span> Acceso a la comunidad Centinela.</li>
-        </ul>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
 
   <!-- #include footer -->
@@ -194,5 +182,6 @@
     </div>
   </footer>
   <!-- #endinclude footer -->
+  </div>
 </body>
 </html>

@@ -37,13 +37,8 @@
   <!-- #endinclude head -->
 </head>
 <body>
-  <div class="bg-field" aria-hidden="true">
-    <div class="bg-grid"></div>
-    <div class="bg-glow bg-glow--1"></div>
-    <div class="bg-glow bg-glow--2"></div>
-    <div class="bg-grain"></div>
-  </div>
-
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div class="shell">
   <!-- #include nav -->
   <!-- ===================== NAV ===================== -->
   <header class="topbar" id="top">
@@ -68,84 +63,68 @@
   </header>
   <!-- #endinclude nav -->
 
-  <main>
-    <!-- ===================== PAGE HERO ===================== -->
-    <section class="page-hero">
-      <div class="wrap">
-        <span class="tag reveal">Centinela Newsletter · Gratis</span>
-        <h1 class="page-hero__title reveal">La puerta de entrada <em>a Centinela.</em></h1>
-        <p class="page-hero__lead reveal">
-          Una newsletter breve, clara y útil para entender mejor cómo invertimos, cómo
-          analizamos el mercado y cómo tomamos decisiones con más criterio. Sin ruido,
-          sin humo y sin recomendaciones de compra o venta.
-        </p>
-        <div class="page-hero__cta reveal">
-          <a class="btn btn--solid" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Empezar gratis</a>
-          <a class="btn btn--line" href="/estrategia">Ver la estrategia</a>
+  <main id="main">
+    <div class="page">
+      <div class="hero landing-hero">
+        <span class="kicker">Centinela Newsletter · Gratis</span>
+        <h1>La puerta de entrada<br />a Centinela.</h1>
+        <p class="lede">Una newsletter breve, clara y útil para entender mejor cómo invertimos, cómo analizamos el mercado y cómo tomamos decisiones con más criterio. Sin ruido, sin humo y sin recomendaciones de compra o venta.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Empezar gratis</a>
+          <a class="btn" href="/estrategia">Ver la estrategia</a>
         </div>
       </div>
-    </section>
 
-    <!-- ===================== QUÉ ENCONTRARÁS ===================== -->
-    <section class="section problema section--tight" id="contenido">
-      <div class="wrap">
-        <span class="tag reveal">Qué encontrarás</span>
-        <h2 class="section__title reveal">Cuatro secciones fijas en cada edición.</h2>
-        <ul class="cards cards--3">
-          <li class="card reveal">
-            <span class="card__idx">01</span>
+      <section id="contenido">
+        <span class="kicker">Qué encontrarás</span>
+        <h2>Cuatro secciones fijas en cada edición.</h2>
+        <div class="grid-2">
+          <article class="card">
+            <span class="kicker">01</span>
             <h3>El concepto</h3>
             <p>Ciclos, momentum y volatilidad explicados sin jerga. La filosofía que hay detrás de Centinela.</p>
-          </li>
-          <li class="card reveal">
-            <span class="card__idx">02</span>
+          </article>
+          <article class="card">
+            <span class="kicker">02</span>
             <h3>El mercado</h3>
             <p>La lectura de la semana, con contexto y sin recomendaciones. Qué está pasando y por qué importa.</p>
-          </li>
-          <li class="card reveal">
-            <span class="card__idx">03</span>
+          </article>
+          <article class="card">
+            <span class="kicker">03</span>
             <h3>Desmontando mitos</h3>
             <p>Ideas comunes sobre inversión que no se sostienen. Lo que los datos dicen realmente.</p>
-          </li>
-          <li class="card reveal">
-            <span class="card__idx">04</span>
+          </article>
+          <article class="card">
+            <span class="kicker">04</span>
             <h3>Seguimiento de la estrategia</h3>
             <p>La evolución de nuestra forma de invertir, actualizada con transparencia. Qué está funcionando, qué no y qué estamos observando.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ===================== UPSELL A ACCESS ===================== -->
-    <section class="section planes section--tight" id="siguiente-nivel">
-      <div class="wrap grid-2">
-        <div class="grid-2__text">
-          <span class="tag reveal">El siguiente nivel</span>
-          <h2 class="section__title reveal">¿Quieres ver cómo pasar de la idea a la implementación?</h2>
-          <p class="section__lead reveal">
-            La newsletter te muestra cómo pensamos en Centinela. Cuando quieras acercarte
-            más a la estrategia y a su ejecución, <em>Centinela Access</em> te ofrece
-            seguimiento de la cartera, pesos exactos y el racional detrás de cada decisión.
-          </p>
-          <a class="btn btn--line reveal" href="/#empezar">Ver Centinela Access</a>
+          </article>
         </div>
-        <ul class="feature-list reveal">
-          <li><span class="feature-list__dot"></span> Seguimiento de la cartera en tiempo real o actualizado.</li>
-          <li><span class="feature-list__dot"></span> Rebalanceo mensual con pesos exactos.</li>
-          <li><span class="feature-list__dot"></span> Recepción de alertas y órdenes para seguir la estrategia.</li>
-          <li><span class="feature-list__dot"></span> Canal directo para resolver dudas y comentar la estrategia.</li>
-        </ul>
-      </div>
-    </section>
+      </section>
 
-    <!-- ===================== CIERRE ===================== -->
-    <section class="section cierre section--tight" id="cierre">
-      <div class="wrap cierre__inner">
-        <h2 class="reveal">Empieza gratis.</h2>
-        <p class="reveal">Suscríbete a la newsletter de Centinela y recibe la próxima edición en tu correo. Puedes darte de baja cuando quieras.</p>
-        <a class="btn btn--solid btn--lg reveal" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Suscribirme gratis</a>
-      </div>
-    </section>
+      <section id="siguiente-nivel">
+        <span class="kicker">El siguiente nivel</span>
+        <h2>¿Quieres ver cómo pasar de la idea a la implementación?</h2>
+        <p class="lede">La newsletter te muestra cómo pensamos en Centinela. Cuando quieras acercarte más a la estrategia y a su ejecución, <em>Centinela Access</em> te ofrece seguimiento de la cartera, pesos exactos y el racional detrás de cada decisión.</p>
+        <div class="card">
+          <ul class="list-check">
+            <li>Seguimiento de la cartera en tiempo real o actualizado.</li>
+            <li>Rebalanceo mensual con pesos exactos.</li>
+            <li>Recepción de alertas y órdenes para seguir la estrategia.</li>
+            <li>Canal directo para resolver dudas y comentar la estrategia.</li>
+          </ul>
+          <a class="btn" href="/#empezar">Ver Centinela Access</a>
+        </div>
+      </section>
+
+      <section id="cierre">
+        <div class="card soft">
+          <h2>Empieza gratis.</h2>
+          <p>Suscríbete a la newsletter de Centinela y recibe la próxima edición en tu correo. Puedes darte de baja cuando quieras.</p>
+          <a class="btn btn-primary" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Suscribirme gratis</a>
+        </div>
+      </section>
+    </div>
   </main>
 
   <!-- #include footer -->
@@ -183,5 +162,6 @@
     </div>
   </footer>
   <!-- #endinclude footer -->
+  </div>
 </body>
 </html>

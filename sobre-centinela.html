@@ -37,13 +37,8 @@
   <!-- #endinclude head -->
 </head>
 <body>
-  <div class="bg-field" aria-hidden="true">
-    <div class="bg-grid"></div>
-    <div class="bg-glow bg-glow--1"></div>
-    <div class="bg-glow bg-glow--2"></div>
-    <div class="bg-grain"></div>
-  </div>
-
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div class="shell">
   <!-- #include nav -->
   <!-- ===================== NAV ===================== -->
   <header class="topbar" id="top">
@@ -68,64 +63,45 @@
   </header>
   <!-- #endinclude nav -->
 
-  <main>
-    <!-- ===================== PAGE HERO ===================== -->
-    <section class="page-hero">
-      <div class="wrap">
-        <span class="tag reveal">Sobre Centinela</span>
-        <h1 class="page-hero__title reveal">Momentum, disciplina, independencia <em>e integridad.</em></h1>
-        <p class="page-hero__lead reveal">
-          Centinela nace con la idea de entender mejor el mercado para tomar decisiones de
-          inversión con más criterio. Apostamos por una forma de invertir clara, sistemática
-          y transparente, basada en reglas, no en intuiciones ni en impulsos.
-        </p>
-        <p class="page-hero__lead reveal">
-          No buscamos complicar la inversión con promesas vacías ni con lenguaje difícil de
-          seguir. Queremos ofrecer una metodología comprensible, una lectura estructurada
-          del mercado y una forma de actuar coherente en el tiempo.
-        </p>
-        <div class="page-hero__cta reveal">
-          <a class="btn btn--solid" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Empezar gratis</a>
-          <a class="btn btn--line" href="/estrategia">Ver la estrategia</a>
+  <main id="main">
+    <div class="page">
+      <div class="hero landing-hero">
+        <span class="kicker">Sobre Centinela</span>
+        <h1>Momentum, disciplina,<br />independencia e integridad.</h1>
+        <p class="lede">Centinela nace con la idea de entender mejor el mercado para tomar decisiones de inversión con más criterio. Apostamos por una forma de invertir clara, sistemática y transparente, basada en reglas, no en intuiciones ni en impulsos.</p>
+        <p class="lede">No buscamos complicar la inversión con promesas vacías ni con lenguaje difícil de seguir. Queremos ofrecer una metodología comprensible, una lectura estructurada del mercado y una forma de actuar coherente en el tiempo.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Empezar gratis</a>
+          <a class="btn" href="/estrategia">Ver la estrategia</a>
         </div>
       </div>
-    </section>
 
-    <!-- ===================== VALORES ===================== -->
-    <section class="section sobre section--tight" id="valores">
-      <div class="wrap">
-        <span class="tag reveal">Nuestros valores</span>
-        <h2 class="section__title reveal">Cuatro principios que guían cada decisión.</h2>
-        <ul class="values">
-          <li class="reveal"><b>Momentum</b><span>Seguir la fuerza del mercado, no la opinión ni el titular de turno.</span></li>
-          <li class="reveal"><b>Disciplina</b><span>Reglas explícitas, sin excepciones. El método por encima del impulso.</span></li>
-          <li class="reveal"><b>Independencia</b><span>Sin incentivos a colocar producto propio ni conflicto de interés.</span></li>
-          <li class="reveal"><b>Integridad</b><span>Transparencia total en cada decisión y en cada resultado.</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ===================== PARA QUIÉN ES ===================== -->
-    <section class="section para-quien section--tight" id="para-quien">
-      <div class="wrap grid-2">
-        <div class="grid-2__text">
-          <span class="tag reveal">Para quién es</span>
-          <h2 class="section__title reveal">¿Encaja Centinela contigo?</h2>
-          <p class="section__lead reveal">
-            Centinela está pensado para personas con conocimientos medios de mercados,
-            ingresos estables y capacidad de ahorro, que quieren invertir con más criterio
-            y seguir una metodología clara.
-          </p>
-          <a class="btn btn--line reveal" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Ver si encaja contigo</a>
+      <section id="valores">
+        <span class="kicker">Nuestros valores</span>
+        <h2>Cuatro principios que guían cada decisión.</h2>
+        <div class="grid-2">
+          <article class="card"><h3>Momentum</h3><p>Seguir la fuerza del mercado, no la opinión ni el titular de turno.</p></article>
+          <article class="card"><h3>Disciplina</h3><p>Reglas explícitas, sin excepciones. El método por encima del impulso.</p></article>
+          <article class="card"><h3>Independencia</h3><p>Sin incentivos a colocar producto propio ni conflicto de interés.</p></article>
+          <article class="card"><h3>Integridad</h3><p>Transparencia total en cada decisión y en cada resultado.</p></article>
         </div>
-        <ul class="feature-list reveal">
-          <li><span class="feature-list__dot"></span> Tienes una cartera y quieres darle más método.</li>
-          <li><span class="feature-list__dot"></span> Ahorras de forma recurrente y piensas a largo plazo.</li>
-          <li><span class="feature-list__dot"></span> Prefieres reglas claras a decisiones impulsivas.</li>
-          <li><span class="feature-list__dot"></span> Quieres entender qué haces y por qué lo haces.</li>
+      </section>
+
+      <section class="audience" id="para-quien">
+        <span class="kicker">Para quién es</span>
+        <h2>¿Encaja Centinela contigo?</h2>
+        <p class="lede">Centinela está pensado para personas con conocimientos medios de mercados, ingresos estables y capacidad de ahorro, que quieren invertir con más criterio y seguir una metodología clara.</p>
+        <ul class="list-check">
+          <li>Tienes una cartera y quieres darle más método.</li>
+          <li>Ahorras de forma recurrente y piensas a largo plazo.</li>
+          <li>Prefieres reglas claras a decisiones impulsivas.</li>
+          <li>Quieres entender qué haces y por qué lo haces.</li>
         </ul>
-      </div>
-    </section>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://centinelaresearch.beehiiv.com/" data-cta="substack">Ver si encaja contigo</a>
+        </div>
+      </section>
+    </div>
   </main>
 
   <!-- #include footer -->
@@ -163,5 +139,6 @@
     </div>
   </footer>
   <!-- #endinclude footer -->
+  </div>
 </body>
 </html>
