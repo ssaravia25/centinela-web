@@ -32,7 +32,7 @@ jobs:
         run: |
           mkdir -p _site/en _site/it _site/de
           cp -R assets _site/
-          cp index.html estrategia.html newsletter.html sobre-centinela.html waitlist.html 404.html robots.txt sitemap.xml _site/
+          cp index.html estrategia.html newsletter.html sobre-centinela.html waitlist.html demo.html 404.html robots.txt sitemap.xml _site/
           for d in en it de; do cp "$d"/*.html "_site/$d/"; done
 
       - name: Comprobar que no se ha colado material interno

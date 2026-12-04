@@ -176,3 +176,50 @@ a.lang__item:hover { background: rgba(245,245,240,0.1); }
 @media (max-width: 650px) { .audience .row { flex-direction: column; align-items: stretch; } .audience .row > :last-child:not(:first-child) { text-align: center; } }
 .page.stack { gap: clamp(32px, 5vw, 48px); }
 .page.stack > section.stack { gap: var(--gap); }
+
+/* ===== Landing de demo de Centinela Access (/demo) =====
+   Viene del <style> inline de demo.html de Toni (centinela-access, commit 1769c2f).
+   Al final, lo que en Access daba centinela.css y aquí no existe (campo numérico)
+   y ajustes frente a reglas del sitio (.card.hero p y el padding de section). */
+.demo-hero { display:grid; grid-template-columns:1.1fr 1fr; gap:clamp(24px,5vw,64px); align-items:center; padding:clamp(24px,5vw,64px); }
+.demo-hero h1 { max-width:14ch; margin:14px 0; }
+.demo-hero .lede { color:#deded4; }
+.demo-hero .actions { margin-top:24px; }
+.demo-hero .demo-newsletter-link {
+  border-color: #deded4;
+  color: #f5f5ee;
+}
+.demo-hero .demo-newsletter-link:hover { background:#25251f; }
+.demo-example { background:#1d1d1a; border:1px solid #545449; border-radius:16px; padding:22px; }
+.demo-example h2 { font-size:1.4rem; margin:0 0 8px; }
+.demo-example p { color:#deded4; }
+.demo-example table { width:100%; border-collapse:collapse; text-align:left; }
+.demo-example th,.demo-example td { padding:10px 4px; border-bottom:1px solid #545449; }
+.demo-example .ticker { display:block; font-size:.875rem; font-weight:400; color:#deded4; }
+.demo-example :is(th,td):last-child { text-align:right; }
+.demo-example td:last-child { color:var(--lime); font-weight:700; }
+.demo-example input { width:100%; margin:8px 0 14px; }
+.demo-weights { padding:clamp(22px,5vw,40px); }
+.demo-weights h2 { margin:0 0 8px; }
+#demo-weights-status { color:var(--muted); }
+.demo-weights ul { display:grid; gap:14px; padding:0; margin:20px 0; list-style:none; }
+.demo-weight-row { display:grid; grid-template-columns: minmax(0,1fr) auto; gap:4px 16px; }
+.demo-weight-row meter { width:100%; height:.75rem; grid-column:1 / -1; accent-color:var(--lime); }
+.demo-weight-row strong, #demo-liquidity strong { font-variant-numeric:tabular-nums; white-space:nowrap; }
+.demo-weight-row small { color:var(--muted); }
+#demo-liquidity { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; padding-top:14px; border-top:1px solid var(--line); }
+.demo-steps h2 { margin-bottom:16px; }
+.demo-steps h3 { margin-top:0; }
+.demo-steps .actions { margin-top:16px; }
+.demo-method { display:grid; grid-template-columns:1fr 1fr; gap:clamp(20px,4vw,48px); align-items:center; }
+.demo-method figure { margin:0; padding:20px; border:1px solid var(--line); border-radius:12px; }
+.demo-method figcaption { margin-bottom:8px; font-weight:700; }
+.demo-method table { width:100%; border-collapse:collapse; text-align:left; }
+.demo-method :is(th,td) { padding:8px 4px; border-bottom:1px solid var(--line); }
+.demo-method td:last-child { text-align:right; }
+@media(max-width:760px) { .demo-hero,.demo-method,.demo-steps .grid-3 { grid-template-columns:1fr; } }
+.demo-example label { display: block; }
+.demo-example input { display: block; width: 100%; max-width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid var(--field-border); border-radius: var(--radius-field); background: var(--paper); color: var(--ink); font: 400 16px/1.3 var(--mono); }
+.demo-example input[aria-invalid="true"] { border-color: var(--error); background-color: #FFF9F8; }
+.card.demo-hero .lede, .card.hero .demo-example p { color: #deded4; }
+.demo-steps { padding: 0; } /* el sitio da padding vertical a todo <section> */

@@ -42,6 +42,13 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://centinelaresearch.com/demo</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://centinelaresearch.com/demo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://centinelaresearch.com/demo"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://centinelaresearch.com/en/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://centinelaresearch.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://centinelaresearch.com/en/"/>

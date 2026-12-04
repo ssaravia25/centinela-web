@@ -52,6 +52,9 @@ GROUPS = {
     "sobre":      {"nav": "sobre",      "robots": "index, follow",   "sitemap": True,  "prioridad": "0.6", "changefreq": "monthly"},
     # Sin enlace en el nav y fuera del sitemap: solo se llega desde el plan Access.
     "waitlist":   {"nav": None,         "robots": "noindex, follow", "sitemap": False, "prioridad": "0.1", "changefreq": "monthly"},
+    # Landing de demo de Centinela Access (viene de la app de Toni). Solo en español:
+    # el selector manda EN/IT/DE a sus homes. En el nav, "Access" apunta aquí.
+    "demo":       {"nav": "access",     "robots": "index, follow",   "sitemap": True,  "prioridad": "0.7", "changefreq": "monthly"},
 }
 
 # ---------------------------------------------------------------- paginas ---
@@ -94,6 +97,11 @@ PAGES = {
         "title": "Súmate a la waitlist · Centinela Access",
         "desc": "Centinela Access aún no está abierto al público. Súmate a la waitlist y sé de los primeros "
                 "en acceder a la estrategia, las carteras y su seguimiento.",
+    },
+    "demo.html": {
+        "group": "demo", "lang": "es", "url": "/demo",
+        "title": "Solicitar una demo · Centinela Access",
+        "desc": "Solicita una demo de Centinela Access y descubre cómo seguir la cartera modelo Centinela UCITS.",
     },
 
     # ---- English (/en) ----------------------------------------------------
